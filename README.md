@@ -35,13 +35,15 @@ Sometimes non-core contributors with particular expertise on a topic are invited
 ### Who Facilitates the Meetings
 
 Current facilitators (date started):
-- **Execution**: coleads [Ansgar Dietrichs](https://github.com/adietrichs) (Oct '25) & [Nixo](https://github.com/nixorokish/) (Apr '26)
-- **Consensus**: [Parithosh Jayanthi](https://github.com/parithosh) (interim, May '26), ~~[Alex Stokes](https://github.com/ralexstokes)~~ (Sep '24, currently out of office)
+- **Execution**: [Ansgar Dietrichs](https://github.com/adietrichs) (Oct '25)
+- **Consensus**: [Alex Stokes](https://github.com/ralexstokes) (Sep '24)
 - **Testing**: coleads [EF EthPandaOps team](https://github.com/ethpandaops/) & [EF STEEL team](https://steel.ethereum.foundation/team/)
 
 Past facilitators:
-- Tim Beiko
-- Danny Ryan
+- Nixo (ACDE)
+- Parithosh Jayanthi (interim ACDC)
+- Tim Beiko (ACDE)
+- Danny Ryan (ACDC)
 - Hudson Jameson
 - Lane Rettig
 - George Hallam
@@ -56,6 +58,22 @@ This repo is managed by the Ethereum Foundation's [Protocol Support team](https:
 
 | Date | Type | № | Issue | Summary | Discussion | Recording | Logs |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 26 Nov 2026 | ACDC | 192 | [#2305](https://github.com/ethereum/pm/issues/2305) | - | [EthMag](https://ethereum-magicians.org/t/30388) | [video](https://youtu.be/Y7VyFz_YOm8) | [logs](https://github.com/nixorokish/eth-protocol-transcripts/tree/main/ACDC/Call-192_2026-11-26) |
+| 23 Nov 2026 | ACDT | 104 | [#2306](https://github.com/ethereum/pm/issues/2306) | - | [EthMag](https://ethereum-magicians.org/t/30411) | - | [logs](https://github.com/nixorokish/eth-protocol-transcripts/tree/main/ACDT/Call-104_2026-11-23) |
+| 19 Nov 2026 | ACDE | 249 | [#2285](https://github.com/ethereum/pm/issues/2285) | - | [EthMag](https://ethereum-magicians.org/t/30071) | [video](https://youtu.be/_1vhi09peLA) | [logs](https://github.com/nixorokish/eth-protocol-transcripts/tree/main/ACDE/Call-249_2026-11-19) |
+| 16 Nov 2026 | ACDT | 103 | [#2299](https://github.com/ethereum/pm/issues/2299) | - | [EthMag](https://ethereum-magicians.org/t/30326) | - | [logs](https://github.com/nixorokish/eth-protocol-transcripts/tree/main/ACDT/Call-103_2026-11-16) |
+| 12 Nov 2026 | ACDC | 191 | [#2291](https://github.com/ethereum/pm/issues/2291) | - | [EthMag](https://ethereum-magicians.org/t/30139) | [video](https://youtu.be/ZsMGx-uF4LY) | [logs](https://github.com/nixorokish/eth-protocol-transcripts/tree/main/ACDC/Call-191_2026-11-12) |
+| 29 Oct 2026 | ACDC | 190 | [#2276](https://github.com/ethereum/pm/issues/2276) | [forkcast](https://forkcast.org/calls/acdc/190) | [EthMag](https://ethereum-magicians.org/t/29994) | [video](https://youtu.be/Qd8DZrmr4x8) | [logs](https://github.com/nixorokish/eth-protocol-transcripts/tree/main/ACDC/Call-190_2026-10-29) |
+| 26 Oct 2026 | ACDT | 102 | [#2281](https://github.com/ethereum/pm/issues/2281) | [forkcast](https://forkcast.org/calls/acdt/102) | [EthMag](https://ethereum-magicians.org/t/30037) | - | [logs](https://github.com/nixorokish/eth-protocol-transcripts/tree/main/ACDT/Call-102_2026-10-26) |
+| 22 Oct 2026 | ACDE | 248 | [#2267](https://github.com/ethereum/pm/issues/2267) | [forkcast](https://forkcast.org/calls/acde/248) | [EthMag](https://ethereum-magicians.org/t/29937) | [video](https://youtu.be/UFfPtJuRsI0) | [logs](https://github.com/nixorokish/eth-protocol-transcripts/tree/main/ACDE/Call-248_2026-10-22) |
+| 19 Oct 2026 | ACDT | 101 | [#2271](https://github.com/ethereum/pm/issues/2271) | [forkcast](https://forkcast.org/calls/acdt/101) | [EthMag](https://ethereum-magicians.org/t/29957) | - | [logs](https://github.com/nixorokish/eth-protocol-transcripts/tree/main/ACDT/Call-101_2026-10-19) |
+| 15 Oct 2026 | ACDC | 189 | [#2247](https://github.com/ethereum/pm/issues/2247) | [forkcast](https://forkcast.org/calls/acdc/189) | [EthMag](https://ethereum-magicians.org/t/29847) | [video](https://youtu.be/6vu9F_j4rNk) | [logs](https://github.com/nixorokish/eth-protocol-transcripts/tree/main/ACDC/Call-189_2026-10-15) |
+| 12 Oct 2026 | ACDT | 100 | [#2264](https://github.com/ethereum/pm/issues/2264) | [forkcast](https://forkcast.org/calls/acdt/100) | [EthMag](https://ethereum-magicians.org/t/29903) | - | [logs](https://github.com/nixorokish/eth-protocol-transcripts/tree/main/ACDT/Call-100_2026-10-12) |
+| 08 Oct 2026 | ACDE | 247 | [#2234](https://github.com/ethereum/pm/issues/2234) | [forkcast](https://forkcast.org/calls/acde/247) | [EthMag](https://ethereum-magicians.org/t/29777) | [video](https://youtu.be/0ZGRqRYac1k) | [logs](https://github.com/nixorokish/eth-protocol-transcripts/tree/main/ACDE/Call-247_2026-10-08) |
+| 05 Oct 2026 | ACDT | 99 | [#2242](https://github.com/ethereum/pm/issues/2242) | [forkcast](https://forkcast.org/calls/acdt/099) | [EthMag](https://ethereum-magicians.org/t/29802) | - | [logs](https://github.com/nixorokish/eth-protocol-transcripts/tree/main/ACDT/Call-099_2026-10-05) |
+| 01 Oct 2026 | ACDC | 188 | [#2227](https://github.com/ethereum/pm/issues/2227) | [forkcast](https://forkcast.org/calls/acdc/188) | [EthMag](https://ethereum-magicians.org/t/29737) | [video](https://youtu.be/8TaMYavJcts) | [logs](https://github.com/nixorokish/eth-protocol-transcripts/tree/main/ACDC/Call-188_2026-10-01) |
+| 28 Sep 2026 | ACDT | 98 | [#2230](https://github.com/ethereum/pm/issues/2230) | [forkcast](https://forkcast.org/calls/acdt/098) | [EthMag](https://ethereum-magicians.org/t/29747) | - | [logs](https://github.com/nixorokish/eth-protocol-transcripts/tree/main/ACDT/Call-098_2026-09-28) |
+| 24 Sep 2026 | ACDE | 246 | [#2223](https://github.com/ethereum/pm/issues/2223) | [forkcast](https://forkcast.org/calls/acde/246) | [EthMag](https://ethereum-magicians.org/t/29677) | [video](https://youtu.be/Kff_x7n5OWk) | [logs](https://github.com/nixorokish/eth-protocol-transcripts/tree/main/ACDE/Call-246_2026-09-24) |
 | 17 Sep 2026 | ACDC | 187 | [#2222](https://github.com/ethereum/pm/issues/2222) | [forkcast](https://forkcast.org/calls/acdc/187) | [EthMag](https://ethereum-magicians.org/t/29676) | [video](https://youtu.be/3wr0wlNjLAU) | [logs](https://github.com/nixorokish/eth-protocol-transcripts/tree/main/ACDC/Call-187_2026-09-17) |
 | 10 Sep 2026 | ACDE | 245 | [#2211](https://github.com/ethereum/pm/issues/2211) | [forkcast](https://forkcast.org/calls/acde/245) | [EthMag](https://ethereum-magicians.org/t/29558) | [video](https://youtu.be/znJGTuHtghw) | [logs](https://github.com/nixorokish/eth-protocol-transcripts/tree/main/ACDE/Call-245_2026-09-10) |
 | 07 Sep 2026 | ACDT | 96 | [#2209](https://github.com/ethereum/pm/issues/2209) | - | [EthMag](https://ethereum-magicians.org/t/29548) | - | [logs](https://github.com/nixorokish/eth-protocol-transcripts/tree/main/ACDT/Call-096_2026-09-07) |

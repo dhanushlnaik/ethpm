@@ -6,6 +6,76 @@
       "youtubePlaylist": "PLJqWcTqh_zKFtf6yUxjwjE5P1gsDSIPjV",
       "calls": [
         {
+          "date": "2026-11-26",
+          "path": "acdc/2026-11-26_192",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 192,
+          "issue": 2305,
+          "videoUrl": "https://youtube.com/watch?v=Y7VyFz_YOm8"
+        },
+        {
+          "date": "2026-11-12",
+          "path": "acdc/2026-11-12_191",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 191,
+          "issue": 2291,
+          "videoUrl": "https://youtube.com/watch?v=ZsMGx-uF4LY"
+        },
+        {
+          "date": "2026-10-29",
+          "path": "acdc/2026-10-29_190",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 190,
+          "issue": 2276,
+          "videoUrl": "https://youtube.com/watch?v=Qd8DZrmr4x8"
+        },
+        {
+          "date": "2026-10-15",
+          "path": "acdc/2026-10-15_189",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 189,
+          "issue": 2247,
+          "videoUrl": "https://youtube.com/watch?v=6vu9F_j4rNk"
+        },
+        {
+          "date": "2026-10-01",
+          "path": "acdc/2026-10-01_188",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 188,
+          "issue": 2227,
+          "videoUrl": "https://youtube.com/watch?v=8TaMYavJcts"
+        },
+        {
           "date": "2026-09-17",
           "path": "acdc/2026-09-17_187",
           "resources": {
@@ -207,6 +277,62 @@
       "name": "All Core Devs - Execution",
       "youtubePlaylist": "PLJqWcTqh_zKFFK2Q3eK2hgbGijW_jf-Q5",
       "calls": [
+        {
+          "date": "2026-11-19",
+          "path": "acde/2026-11-19_249",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 249,
+          "issue": 2285,
+          "videoUrl": "https://youtube.com/watch?v=_1vhi09peLA"
+        },
+        {
+          "date": "2026-10-22",
+          "path": "acde/2026-10-22_248",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 248,
+          "issue": 2267,
+          "videoUrl": "https://youtube.com/watch?v=UFfPtJuRsI0"
+        },
+        {
+          "date": "2026-10-08",
+          "path": "acde/2026-10-08_247",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 247,
+          "issue": 2234,
+          "videoUrl": "https://youtube.com/watch?v=0ZGRqRYac1k"
+        },
+        {
+          "date": "2026-09-24",
+          "path": "acde/2026-09-24_246",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 246,
+          "issue": 2223,
+          "videoUrl": "https://youtube.com/watch?v=Kff_x7n5OWk"
+        },
         {
           "date": "2026-09-10",
           "path": "acde/2026-09-10_245",
@@ -437,6 +563,154 @@
       "name": "All Core Devs - Testing",
       "youtubePlaylist": "PLJqWcTqh_zKFE51VgNZmgT5SGYTKnyY6Y",
       "calls": [
+        {
+          "date": "2026-11-23",
+          "path": "acdt/2026-11-23_104",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json",
+            "transcript_cl": "transcript_cl.vtt",
+            "chat_cl": "chat_cl.txt",
+            "tldr_cl": "tldr_cl.json"
+          },
+          "number": 104,
+          "issue": 2306,
+          "videoUrl": "https://www.youtube.com/watch?v=XjVCrKfUZyQ",
+          "breakoutVideoUrls": {
+            "cl": "https://www.youtube.com/watch?v=InG4iDeL5Mo"
+          }
+        },
+        {
+          "date": "2026-11-16",
+          "path": "acdt/2026-11-16_103",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 103,
+          "issue": 2299,
+          "videoUrl": "https://www.youtube.com/watch?v=ltmaae3DFY0"
+        },
+        {
+          "date": "2026-10-26",
+          "path": "acdt/2026-10-26_102",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 102,
+          "issue": 2281,
+          "videoUrl": "https://www.youtube.com/watch?v=eeVKkgnOAjs"
+        },
+        {
+          "date": "2026-10-19",
+          "path": "acdt/2026-10-19_101",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json",
+            "transcript_cl": "transcript_cl.vtt",
+            "chat_cl": "chat_cl.txt",
+            "tldr_cl": "tldr_cl.json"
+          },
+          "number": 101,
+          "issue": 2271,
+          "videoUrl": "https://www.youtube.com/watch?v=OIai2s05-3A",
+          "breakoutVideoUrls": {
+            "cl": "https://www.youtube.com/watch?v=2uReb6aWzLE"
+          }
+        },
+        {
+          "date": "2026-10-12",
+          "path": "acdt/2026-10-12_100",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json",
+            "transcript_cl": "transcript_cl.vtt",
+            "chat_cl": "chat_cl.txt",
+            "tldr_cl": "tldr_cl.json"
+          },
+          "number": 100,
+          "issue": 2264,
+          "videoUrl": "https://www.youtube.com/watch?v=Y62XSNXxku8",
+          "breakoutVideoUrls": {
+            "cl": "https://www.youtube.com/watch?v=ZoLm3t-JSL4"
+          }
+        },
+        {
+          "date": "2026-10-05",
+          "path": "acdt/2026-10-05_099",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json",
+            "transcript_cl": "transcript_cl.vtt",
+            "chat_cl": "chat_cl.txt",
+            "tldr_cl": "tldr_cl.json"
+          },
+          "number": 99,
+          "issue": 2242,
+          "videoUrl": "https://www.youtube.com/watch?v=E7Ix7U9lFEw",
+          "breakoutVideoUrls": {
+            "cl": "https://www.youtube.com/watch?v=Qi8-oOvANIY"
+          }
+        },
+        {
+          "date": "2026-09-28",
+          "path": "acdt/2026-09-28_098",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json",
+            "transcript_cl": "transcript_cl.vtt",
+            "chat_cl": "chat_cl.txt",
+            "tldr_cl": "tldr_cl.json"
+          },
+          "number": 98,
+          "issue": 2230,
+          "videoUrl": "https://www.youtube.com/watch?v=-7l2yAQQSm8",
+          "breakoutVideoUrls": {
+            "cl": "https://www.youtube.com/watch?v=Lp6PzaGdJCg"
+          }
+        },
+        {
+          "date": "2026-09-21",
+          "path": "acdt/2026-09-21_097",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json",
+            "transcript_cl": "transcript_cl.vtt",
+            "chat_cl": "chat_cl.txt",
+            "tldr_cl": "tldr_cl.json"
+          },
+          "number": 97,
+          "issue": 2225,
+          "videoUrl": "https://www.youtube.com/watch?v=ESJMv-hVxPw",
+          "breakoutVideoUrls": {
+            "cl": "https://www.youtube.com/watch?v=-70GGWWb-v4"
+          }
+        },
         {
           "date": "2026-09-14",
           "path": "acdt/2026-09-14_096",
@@ -986,6 +1260,34 @@
       "youtubePlaylist": "PLJqWcTqh_zKH6BWQNJBTsIispobvV7pa4",
       "calls": [
         {
+          "date": "2026-11-11",
+          "path": "encryptthemempool/2026-11-11_012",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 12,
+          "issue": 2300,
+          "videoUrl": "https://www.youtube.com/watch?v=5rWjW85uUH8"
+        },
+        {
+          "date": "2026-10-14",
+          "path": "encryptthemempool/2026-10-14_011",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 11,
+          "issue": 2240,
+          "videoUrl": "https://www.youtube.com/watch?v=daie2AmdpOs"
+        },
+        {
           "date": "2026-09-16",
           "path": "encryptthemempool/2026-09-16_010",
           "resources": {
@@ -1263,6 +1565,76 @@
       "name": "FOCIL Breakout",
       "youtubePlaylist": "PLJqWcTqh_zKFIaCmjgKO4HJLn4y-Rg3He",
       "calls": [
+        {
+          "date": "2026-11-24",
+          "path": "focil/2026-11-24_047",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 47,
+          "issue": 2308,
+          "videoUrl": "https://www.youtube.com/watch?v=pfkFS9Rf_B4"
+        },
+        {
+          "date": "2026-11-17",
+          "path": "focil/2026-11-17_046",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 46,
+          "issue": 2289,
+          "videoUrl": "https://www.youtube.com/watch?v=HWMWZhLRPoc"
+        },
+        {
+          "date": "2026-10-27",
+          "path": "focil/2026-10-27_045",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 45,
+          "issue": 2286,
+          "videoUrl": "https://www.youtube.com/watch?v=zvxg617rOkQ"
+        },
+        {
+          "date": "2026-10-13",
+          "path": "focil/2026-10-13_044",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 44,
+          "issue": 2268,
+          "videoUrl": "https://www.youtube.com/watch?v=ngKMfNOyyDQ"
+        },
+        {
+          "date": "2026-09-29",
+          "path": "focil/2026-09-29_043",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 43,
+          "issue": 2235,
+          "videoUrl": "https://www.youtube.com/watch?v=0tocJVibSE8"
+        },
         {
           "date": "2026-09-15",
           "path": "focil/2026-09-15_042",
@@ -1598,6 +1970,62 @@
       "youtubePlaylist": null,
       "calls": [
         {
+          "date": "2026-11-17",
+          "path": "nativeaa/2026-11-17_008",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 8,
+          "issue": 2295,
+          "videoUrl": "https://www.youtube.com/watch?v=K7LSqIMjo2w"
+        },
+        {
+          "date": "2026-10-20",
+          "path": "nativeaa/2026-10-20_007",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 7,
+          "issue": 2272,
+          "videoUrl": "https://www.youtube.com/watch?v=C0rD8pi3B3I"
+        },
+        {
+          "date": "2026-10-06",
+          "path": "nativeaa/2026-10-06_006",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 6,
+          "issue": 2241,
+          "videoUrl": "https://www.youtube.com/watch?v=r7w0rd_TCxo"
+        },
+        {
+          "date": "2026-09-22",
+          "path": "nativeaa/2026-09-22_005",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 5,
+          "issue": 2221,
+          "videoUrl": "https://www.youtube.com/watch?v=Uhrx_xh_Hhg"
+        },
+        {
           "date": "2026-09-08",
           "path": "nativeaa/2026-09-08_004",
           "resources": {
@@ -1740,6 +2168,48 @@
       "youtubePlaylist": "PLJqWcTqh_zKHrBqj0fnITKvW5x7LYn2qG",
       "calls": [
         {
+          "date": "2026-11-18",
+          "path": "p2pnetworking/2026-11-18_011",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 11,
+          "issue": 2302,
+          "videoUrl": "https://www.youtube.com/watch?v=0igAIWi840o"
+        },
+        {
+          "date": "2026-10-21",
+          "path": "p2pnetworking/2026-10-21_010",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 10,
+          "issue": 2274,
+          "videoUrl": "https://www.youtube.com/watch?v=iNig7M-Ay8U"
+        },
+        {
+          "date": "2026-10-07",
+          "path": "p2pnetworking/2026-10-07_009",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 9,
+          "issue": 2262,
+          "videoUrl": "https://www.youtube.com/watch?v=Av6VvmP6V_k"
+        },
+        {
           "date": "2026-09-09",
           "path": "p2pnetworking/2026-09-09_008",
           "resources": {
@@ -1850,6 +2320,82 @@
           "number": 1,
           "issue": 2051,
           "videoUrl": "https://www.youtube.com/watch?v=sxhosPIdzWM"
+        }
+      ]
+    },
+    "pqcl": {
+      "name": "PQ-CL Breakout",
+      "youtubePlaylist": "PLQhQJmWcNH2k",
+      "calls": [
+        {
+          "date": "2026-11-27",
+          "path": "pqcl/2026-11-27_005",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 5,
+          "issue": 2319,
+          "videoUrl": "https://www.youtube.com/watch?v=rVujfU2x3zM"
+        },
+        {
+          "date": "2026-11-24",
+          "path": "pqcl/2026-11-24_004",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 4,
+          "issue": 2315,
+          "videoUrl": "https://www.youtube.com/watch?v=th198L2P66M"
+        },
+        {
+          "date": "2026-11-20",
+          "path": "pqcl/2026-11-20_003",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 3,
+          "issue": 2313,
+          "videoUrl": "https://www.youtube.com/watch?v=xc35U80QOVM"
+        },
+        {
+          "date": "2026-11-18",
+          "path": "pqcl/2026-11-18_002",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 2,
+          "issue": 2310,
+          "videoUrl": "https://www.youtube.com/watch?v=GNX7IbGlR4o"
+        },
+        {
+          "date": "2026-11-17",
+          "path": "pqcl/2026-11-17_001",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 1,
+          "issue": 2304,
+          "videoUrl": "https://www.youtube.com/watch?v=PLuof56RWao"
         }
       ]
     },
@@ -2144,6 +2690,62 @@
       "youtubePlaylist": "PLJqWcTqh_zKEOum3uR0odkH59fmGUYuZB",
       "calls": [
         {
+          "date": "2026-11-25",
+          "path": "pqtransactionsignatures/2026-11-25_019",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 19,
+          "issue": 2312,
+          "videoUrl": "https://www.youtube.com/watch?v=76rg5YvnPJQ"
+        },
+        {
+          "date": "2026-11-11",
+          "path": "pqtransactionsignatures/2026-11-11_018",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 18,
+          "issue": 2298,
+          "videoUrl": "https://www.youtube.com/watch?v=1i4dxcHTRA8"
+        },
+        {
+          "date": "2026-10-28",
+          "path": "pqtransactionsignatures/2026-10-28_017",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 17,
+          "issue": 2283,
+          "videoUrl": "https://www.youtube.com/watch?v=oFDXXviYdXA"
+        },
+        {
+          "date": "2026-09-30",
+          "path": "pqtransactionsignatures/2026-09-30_016",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 16,
+          "issue": 2236,
+          "videoUrl": "https://www.youtube.com/watch?v=hXG-ahMY2oA"
+        },
+        {
           "date": "2026-09-16",
           "path": "pqtransactionsignatures/2026-09-16_015",
           "resources": {
@@ -2357,6 +2959,62 @@
       "name": "RPC Standards",
       "youtubePlaylist": "PLJqWcTqh_zKEl8EKKTBHWRFZ4-muNiWDX",
       "calls": [
+        {
+          "date": "2026-11-16",
+          "path": "rpcstandards/2026-11-16_038",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 38,
+          "issue": 2301,
+          "videoUrl": "https://www.youtube.com/watch?v=y9Qdp-r1YAk"
+        },
+        {
+          "date": "2026-10-19",
+          "path": "rpcstandards/2026-10-19_037",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 37,
+          "issue": 2277,
+          "videoUrl": "https://www.youtube.com/watch?v=euOJSP2DXYA"
+        },
+        {
+          "date": "2026-10-05",
+          "path": "rpcstandards/2026-10-05_036",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 36,
+          "issue": 2258,
+          "videoUrl": "https://www.youtube.com/watch?v=IMRx4guFBJs"
+        },
+        {
+          "date": "2026-09-21",
+          "path": "rpcstandards/2026-09-21_035",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 35,
+          "issue": 2228,
+          "videoUrl": "https://www.youtube.com/watch?v=L4_CuLJ231U"
+        },
         {
           "date": "2026-09-07",
           "path": "rpcstandards/2026-09-07_034",
@@ -2668,6 +3326,20 @@
       "name": "L1-zkEVM Breakout",
       "youtubePlaylist": "PLJqWcTqh_zKH-673NddaSqiQFIWMMopf_",
       "calls": [
+        {
+          "date": "2026-10-14",
+          "path": "zkevm/2026-10-14_009",
+          "resources": {
+            "transcript": "transcript.vtt",
+            "transcript_corrected": "transcript_corrected.vtt",
+            "changelog": "transcript_changelog.tsv",
+            "chat": "chat.txt",
+            "tldr": "tldr.json"
+          },
+          "number": 9,
+          "issue": 2269,
+          "videoUrl": "https://www.youtube.com/watch?v=VJnUl6udMGg"
+        },
         {
           "date": "2026-09-09",
           "path": "zkevm/2026-09-09_008",

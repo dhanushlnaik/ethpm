@@ -905,11 +905,11 @@
         "skip_youtube_upload": true,
         "skip_transcript_processing": false,
         "youtube_upload_processed": false,
-        "transcript_processed": false,
+        "transcript_processed": true,
         "upload_attempt_count": 0,
         "transcript_attempt_count": 0,
         "telegram_message_id": null,
-        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams_posted_to_discourse": true,
         "youtube_streams": [
           {
             "broadcast_id": "Kff_x7n5OWk",
@@ -920,7 +920,111 @@
           }
         ],
         "occurrence_number": 37,
-        "discourse_topic_id": 29677
+        "discourse_topic_id": 29677,
+        "discord_notification_sent": true
+      },
+      {
+        "issue_number": 2234,
+        "issue_title": "All Core Devs - Execution (ACDE) #247, October 8, 2026",
+        "start_time": "2026-10-08T14:00:00Z",
+        "duration": 90,
+        "skip_youtube_upload": true,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": false,
+        "transcript_processed": true,
+        "upload_attempt_count": 0,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": true,
+        "youtube_streams": [
+          {
+            "broadcast_id": "0ZGRqRYac1k",
+            "stream_id": "6rYoXJ_3BbPyWx_GQDDRRQ1790414288662911",
+            "stream_url": "https://youtube.com/watch?v=0ZGRqRYac1k",
+            "rtmp_url": "rtmp://a.rtmp.youtube.com/live2/b23h-gjtu-jhrv-sjcd-8k0u",
+            "scheduled_time": "2026-10-08T14:00:00.000Z"
+          }
+        ],
+        "occurrence_number": 38,
+        "discourse_topic_id": 29777,
+        "discord_notification_sent": true
+      },
+      {
+        "issue_number": 2267,
+        "issue_title": "All Core Devs - Execution (ACDE) #248, October 22, 2026",
+        "start_time": "2026-10-22T14:00:00Z",
+        "duration": 90,
+        "skip_youtube_upload": true,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": false,
+        "transcript_processed": true,
+        "upload_attempt_count": 0,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": true,
+        "youtube_streams": [
+          {
+            "broadcast_id": "UFfPtJuRsI0",
+            "stream_id": "6rYoXJ_3BbPyWx_GQDDRRQ1791623927221343",
+            "stream_url": "https://youtube.com/watch?v=UFfPtJuRsI0",
+            "rtmp_url": "rtmp://a.rtmp.youtube.com/live2/q9w7-csfv-1g9d-jc0h-6ft7",
+            "scheduled_time": "2026-10-22T14:00:00.000Z"
+          }
+        ],
+        "occurrence_number": 39,
+        "discourse_topic_id": 29937,
+        "discord_notification_sent": true
+      },
+      {
+        "issue_number": 2285,
+        "issue_title": "All Core Devs - Execution (ACDE) #249, November 19, 2026",
+        "start_time": "2026-11-19T14:00:00Z",
+        "duration": 90,
+        "skip_youtube_upload": true,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": false,
+        "transcript_processed": true,
+        "upload_attempt_count": 0,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": true,
+        "youtube_streams": [
+          {
+            "broadcast_id": "_1vhi09peLA",
+            "stream_id": "6rYoXJ_3BbPyWx_GQDDRRQ1792833410351994",
+            "stream_url": "https://youtube.com/watch?v=_1vhi09peLA",
+            "rtmp_url": "rtmp://a.rtmp.youtube.com/live2/r0up-2fcv-jcrz-uh6d-em8m",
+            "scheduled_time": "2026-11-05T14:00:00.000Z"
+          }
+        ],
+        "occurrence_number": 40,
+        "discourse_topic_id": 30071,
+        "discord_notification_sent": true
+      },
+      {
+        "issue_number": 2316,
+        "issue_title": "All Core Devs - Execution (ACDE) #250, December 3, 2026",
+        "start_time": "2026-12-03T14:00:00Z",
+        "duration": 90,
+        "skip_youtube_upload": true,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": false,
+        "transcript_processed": false,
+        "upload_attempt_count": 0,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": [
+          {
+            "broadcast_id": "HqMLFSy_Hms",
+            "stream_id": "6rYoXJ_3BbPyWx_GQDDRRQ1795252335653235",
+            "stream_url": "https://youtube.com/watch?v=HqMLFSy_Hms",
+            "rtmp_url": "rtmp://a.rtmp.youtube.com/live2/fyx4-mu36-kebj-x49p-09jc",
+            "scheduled_time": "2026-12-03T14:00:00.000Z"
+          }
+        ],
+        "occurrence_number": 41,
+        "discourse_topic_id": 30463
       }
     ],
     "calendar_event_id": "02cu1b1g1mscunv7d3p0ilg3gg",
@@ -1750,6 +1854,161 @@
         "occurrence_number": 33,
         "discourse_topic_id": 29676,
         "discord_notification_sent": true
+      },
+      {
+        "issue_number": 2227,
+        "issue_title": "All Core Devs - Consensus (ACDC) #188, October 1, 2026",
+        "start_time": "2026-10-01T14:00:00Z",
+        "duration": 90,
+        "skip_youtube_upload": true,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": false,
+        "transcript_processed": true,
+        "upload_attempt_count": 0,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": true,
+        "youtube_streams": [
+          {
+            "broadcast_id": "8TaMYavJcts",
+            "stream_id": "6rYoXJ_3BbPyWx_GQDDRRQ1789809446463285",
+            "stream_url": "https://youtube.com/watch?v=8TaMYavJcts",
+            "rtmp_url": "rtmp://a.rtmp.youtube.com/live2/6b6c-ap35-ek0x-1j8g-bcgm",
+            "scheduled_time": "2026-10-01T14:00:00.000Z"
+          }
+        ],
+        "occurrence_number": 34,
+        "discourse_topic_id": 29737,
+        "discord_notification_sent": true
+      },
+      {
+        "issue_number": 2247,
+        "issue_title": "All Core Devs - Consensus (ACDC) #189, October 15, 2026",
+        "start_time": "2026-10-15T14:00:00Z",
+        "duration": 90,
+        "skip_youtube_upload": true,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": false,
+        "transcript_processed": true,
+        "upload_attempt_count": 0,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": true,
+        "youtube_streams": [
+          {
+            "broadcast_id": "6vu9F_j4rNk",
+            "stream_id": "6rYoXJ_3BbPyWx_GQDDRRQ1791019107553508",
+            "stream_url": "https://youtube.com/watch?v=6vu9F_j4rNk",
+            "rtmp_url": "rtmp://a.rtmp.youtube.com/live2/04kq-bxcd-tbpw-qvwy-5y8b",
+            "scheduled_time": "2026-10-15T14:00:00.000Z"
+          }
+        ],
+        "occurrence_number": 35,
+        "discourse_topic_id": 29847,
+        "discord_notification_sent": true
+      },
+      {
+        "issue_number": 2276,
+        "issue_title": "All Core Devs - Consensus (ACDC) #190, October 29, 2026",
+        "start_time": "2026-10-29T14:00:00Z",
+        "duration": 90,
+        "skip_youtube_upload": true,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": false,
+        "transcript_processed": true,
+        "upload_attempt_count": 0,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": true,
+        "youtube_streams": [
+          {
+            "broadcast_id": "Qd8DZrmr4x8",
+            "stream_id": "6rYoXJ_3BbPyWx_GQDDRRQ1792228607231251",
+            "stream_url": "https://youtube.com/watch?v=Qd8DZrmr4x8",
+            "rtmp_url": "rtmp://a.rtmp.youtube.com/live2/57s0-42eu-1h49-up60-5x71",
+            "scheduled_time": "2026-10-29T14:00:00.000Z"
+          }
+        ],
+        "occurrence_number": 36,
+        "discourse_topic_id": 29994,
+        "discord_notification_sent": true
+      },
+      {
+        "issue_number": 2291,
+        "issue_title": "All Core Devs - Consensus (ACDC) #191, November 12, 2026",
+        "start_time": "2026-11-12T14:00:00Z",
+        "duration": 90,
+        "skip_youtube_upload": true,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": false,
+        "transcript_processed": true,
+        "upload_attempt_count": 0,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": true,
+        "youtube_streams": [
+          {
+            "broadcast_id": "ZsMGx-uF4LY",
+            "stream_id": "6rYoXJ_3BbPyWx_GQDDRRQ1793437906791590",
+            "stream_url": "https://youtube.com/watch?v=ZsMGx-uF4LY",
+            "rtmp_url": "rtmp://a.rtmp.youtube.com/live2/qkqq-8um8-qpjw-1j70-a7cj",
+            "scheduled_time": "2026-11-12T14:00:00.000Z"
+          }
+        ],
+        "occurrence_number": 37,
+        "discourse_topic_id": 30139,
+        "discord_notification_sent": true
+      },
+      {
+        "issue_number": 2305,
+        "issue_title": "All Core Devs - Consensus (ACDC) #192, November 26, 2026",
+        "start_time": "2026-11-26T14:00:00Z",
+        "duration": 90,
+        "skip_youtube_upload": true,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": false,
+        "transcript_processed": true,
+        "upload_attempt_count": 0,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": true,
+        "youtube_streams": [
+          {
+            "broadcast_id": "Y7VyFz_YOm8",
+            "stream_id": "6rYoXJ_3BbPyWx_GQDDRRQ1794647490252619",
+            "stream_url": "https://youtube.com/watch?v=Y7VyFz_YOm8",
+            "rtmp_url": "rtmp://a.rtmp.youtube.com/live2/5x8g-ap9y-vpwd-wwvd-2gdm",
+            "scheduled_time": "2026-11-26T14:00:00.000Z"
+          }
+        ],
+        "occurrence_number": 38,
+        "discourse_topic_id": 30388,
+        "discord_notification_sent": true
+      },
+      {
+        "issue_number": 2322,
+        "issue_title": "All Core Devs - Consensus (ACDC) #193, December 10, 2026",
+        "start_time": "2026-12-10T14:00:00Z",
+        "duration": 90,
+        "skip_youtube_upload": true,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": false,
+        "transcript_processed": false,
+        "upload_attempt_count": 0,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": [
+          {
+            "broadcast_id": "iCCCBlbWUVA",
+            "stream_id": "6rYoXJ_3BbPyWx_GQDDRRQ1795857127183637",
+            "stream_url": "https://youtube.com/watch?v=iCCCBlbWUVA",
+            "rtmp_url": "rtmp://a.rtmp.youtube.com/live2/mjpc-v3ht-prxx-v4ph-3prw",
+            "scheduled_time": "2026-12-10T14:00:00.000Z"
+          }
+        ],
+        "occurrence_number": 39,
+        "discourse_topic_id": 30538
       }
     ],
     "uuid": "d75yTKdtQVSo78I9Xf/T7Q=="
@@ -3405,6 +3664,253 @@
         "duration": 60,
         "skip_youtube_upload": false,
         "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 1,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 65,
+        "discourse_topic_id": 29686,
+        "discord_notification_sent": true,
+        "youtube_video_id": "ESJMv-hVxPw",
+        "breakout_youtube": {
+          "cl": {
+            "upload_attempt_count": 1,
+            "playlist_assignment_processed": true,
+            "youtube_video_id": "-70GGWWb-v4",
+            "youtube_upload_processed": true
+          }
+        },
+        "notifications": [
+          {
+            "type": "youtube_upload",
+            "content": "CL breakout recording uploaded: ACDT #97 (CL Breakout), Sept 21, 2026",
+            "timestamp": "2026-09-21T15:42:52.545332+00:00",
+            "url": "https://youtu.be/-70GGWWb-v4"
+          }
+        ]
+      },
+      {
+        "issue_number": 2230,
+        "issue_title": "All Core Devs - Testing (ACDT) #98, September 28, 2026",
+        "start_time": "2026-09-28T14:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 1,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 66,
+        "discourse_topic_id": 29747,
+        "discord_notification_sent": true,
+        "youtube_video_id": "-7l2yAQQSm8",
+        "breakout_youtube": {
+          "cl": {
+            "upload_attempt_count": 1,
+            "playlist_assignment_processed": true,
+            "youtube_video_id": "Lp6PzaGdJCg",
+            "youtube_upload_processed": true
+          }
+        },
+        "notifications": [
+          {
+            "type": "youtube_upload",
+            "content": "CL breakout recording uploaded: ACDT #98 (CL Breakout), September 28, 2026",
+            "timestamp": "2026-09-28T15:48:28.439879+00:00",
+            "url": "https://youtu.be/Lp6PzaGdJCg"
+          }
+        ]
+      },
+      {
+        "issue_number": 2242,
+        "issue_title": "All Core Devs - Testing (ACDT) #99, October 5, 2026",
+        "start_time": "2026-10-05T14:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 1,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 67,
+        "discourse_topic_id": 29802,
+        "discord_notification_sent": true,
+        "youtube_video_id": "E7Ix7U9lFEw",
+        "breakout_youtube": {
+          "cl": {
+            "upload_attempt_count": 1,
+            "playlist_assignment_processed": true,
+            "youtube_video_id": "Qi8-oOvANIY",
+            "youtube_upload_processed": true
+          }
+        },
+        "notifications": [
+          {
+            "type": "youtube_upload",
+            "content": "CL breakout recording uploaded: ACDT #99 (CL Breakout), October 5, 2026",
+            "timestamp": "2026-10-05T16:07:36.265401+00:00",
+            "url": "https://youtu.be/Qi8-oOvANIY"
+          }
+        ]
+      },
+      {
+        "issue_number": 2264,
+        "issue_title": "All Core Devs - Testing (ACDT) #100, October 12, 2026",
+        "start_time": "2026-10-12T14:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 1,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 68,
+        "discourse_topic_id": 29903,
+        "discord_notification_sent": true,
+        "youtube_video_id": "Y62XSNXxku8",
+        "breakout_youtube": {
+          "cl": {
+            "upload_attempt_count": 1,
+            "playlist_assignment_processed": true,
+            "youtube_video_id": "ZoLm3t-JSL4",
+            "youtube_upload_processed": true
+          }
+        },
+        "notifications": [
+          {
+            "type": "youtube_upload",
+            "content": "CL breakout recording uploaded: ACDT #100 (CL Breakout), October 12, 2026",
+            "timestamp": "2026-10-12T16:07:47.133736+00:00",
+            "url": "https://youtu.be/ZoLm3t-JSL4"
+          }
+        ]
+      },
+      {
+        "issue_number": 2271,
+        "issue_title": "All Core Devs - Testing (ACDT) #101, October 19, 2026",
+        "start_time": "2026-10-19T14:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 1,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 69,
+        "discourse_topic_id": 29957,
+        "discord_notification_sent": true,
+        "youtube_video_id": "OIai2s05-3A",
+        "breakout_youtube": {
+          "cl": {
+            "upload_attempt_count": 1,
+            "playlist_assignment_processed": true,
+            "youtube_video_id": "2uReb6aWzLE",
+            "youtube_upload_processed": true
+          }
+        },
+        "notifications": [
+          {
+            "type": "youtube_upload",
+            "content": "CL breakout recording uploaded: ACDT #101 (CL Breakout), October 19, 2026",
+            "timestamp": "2026-10-19T16:08:35.135798+00:00",
+            "url": "https://youtu.be/2uReb6aWzLE"
+          }
+        ]
+      },
+      {
+        "issue_number": 2281,
+        "issue_title": "All Core Devs - Testing (ACDT) #102 October 26, 2026",
+        "start_time": "2026-10-26T14:00:00Z",
+        "duration": 90,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 1,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 70,
+        "discourse_topic_id": 30037,
+        "youtube_video_id": "eeVKkgnOAjs"
+      },
+      {
+        "issue_number": 2299,
+        "issue_title": "All Core Devs - Testing (ACDT) #103, November 16, 2026",
+        "start_time": "2026-11-16T14:00:00Z",
+        "duration": 90,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 2,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 71,
+        "discourse_topic_id": 30326,
+        "discord_notification_sent": true,
+        "youtube_video_id": "ltmaae3DFY0"
+      },
+      {
+        "issue_number": 2306,
+        "issue_title": "All Core Devs - Testing (ACDT) #104, November 23, 2026",
+        "start_time": "2026-11-23T14:00:00Z",
+        "duration": 90,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 2,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 72,
+        "discourse_topic_id": 30411,
+        "discord_notification_sent": true,
+        "breakout_youtube": {
+          "cl": {
+            "upload_attempt_count": 1,
+            "playlist_assignment_processed": true,
+            "youtube_video_id": "InG4iDeL5Mo",
+            "youtube_upload_processed": true
+          }
+        },
+        "notifications": [
+          {
+            "type": "youtube_upload",
+            "content": "CL breakout recording uploaded: ACDT #104 (CL Breakout), November 23, 2026",
+            "timestamp": "2026-11-23T16:05:57.806594+00:00",
+            "url": "https://youtu.be/InG4iDeL5Mo"
+          }
+        ],
+        "youtube_video_id": "XjVCrKfUZyQ"
+      },
+      {
+        "issue_number": 2320,
+        "issue_title": "All Core Devs - Testing (ACDT) #105, November 30, 2026",
+        "start_time": "2026-11-30T14:00:00Z",
+        "duration": 90,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
         "youtube_upload_processed": false,
         "transcript_processed": false,
         "upload_attempt_count": 0,
@@ -3412,8 +3918,8 @@
         "telegram_message_id": null,
         "youtube_streams_posted_to_discourse": false,
         "youtube_streams": null,
-        "occurrence_number": 65,
-        "discourse_topic_id": 29686
+        "occurrence_number": 73,
+        "discourse_topic_id": 30500
       }
     ],
     "uuid": "VSEv1YKSToeM9+peGbhxDQ==",
@@ -4162,6 +4668,40 @@
         "youtube_streams": null,
         "occurrence_number": 15,
         "discourse_topic_id": 29418
+      },
+      {
+        "issue_number": 2231,
+        "issue_title": "EIPIP Meeting #131, Oct 21, 2026",
+        "start_time": "2026-10-21T16:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": true,
+        "skip_transcript_processing": true,
+        "youtube_upload_processed": false,
+        "transcript_processed": false,
+        "upload_attempt_count": 0,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 16,
+        "discourse_topic_id": 29748
+      },
+      {
+        "issue_number": 2288,
+        "issue_title": "EIPIP Meeting #132, Nov 18, 2026",
+        "start_time": "2026-11-18T16:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": true,
+        "skip_transcript_processing": true,
+        "youtube_upload_processed": false,
+        "transcript_processed": false,
+        "upload_attempt_count": 0,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 17,
+        "discourse_topic_id": 30084
       }
     ],
     "calendar_event_id": "iv5tfm9lgpgeadncqqm6h12om8"
@@ -5117,6 +5657,96 @@
         "occurrence_number": 32,
         "discourse_topic_id": 29624,
         "youtube_video_id": "skrZKWT5fNg"
+      },
+      {
+        "issue_number": 2235,
+        "issue_title": "FOCIL Breakout #43, September 29, 2026",
+        "start_time": "2026-09-29T13:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 1,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 33,
+        "discourse_topic_id": 29790,
+        "youtube_video_id": "0tocJVibSE8"
+      },
+      {
+        "issue_number": 2268,
+        "issue_title": "FOCIL Breakout #44, October 13, 2026",
+        "start_time": "2026-10-13T13:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 1,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 34,
+        "discourse_topic_id": 29952,
+        "youtube_video_id": "ngKMfNOyyDQ"
+      },
+      {
+        "issue_number": 2286,
+        "issue_title": "FOCIL Breakout #45, October 27, 2026",
+        "start_time": "2026-10-27T13:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 1,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 35,
+        "discourse_topic_id": 30082,
+        "youtube_video_id": "zvxg617rOkQ"
+      },
+      {
+        "issue_number": 2289,
+        "issue_title": "FOCIL Breakout #46, November 17, 2026",
+        "start_time": "2026-11-17T13:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 1,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 36,
+        "discourse_topic_id": 30100,
+        "youtube_video_id": "HWMWZhLRPoc"
+      },
+      {
+        "issue_number": 2308,
+        "issue_title": "FOCIL Breakout #47, November 24, 2026",
+        "start_time": "2026-11-24T13:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 1,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 37,
+        "discourse_topic_id": 30420,
+        "youtube_video_id": "pfkFS9Rf_B4"
       }
     ]
   },
@@ -5613,6 +6243,78 @@
         "occurrence_number": 24,
         "discourse_topic_id": 29605,
         "youtube_video_id": "qlOjKhsWFQs"
+      },
+      {
+        "issue_number": 2228,
+        "issue_title": "RPC Standards # 35, September 21, 2026",
+        "start_time": "2026-09-21T15:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 1,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 25,
+        "discourse_topic_id": 29742,
+        "youtube_video_id": "L4_CuLJ231U"
+      },
+      {
+        "issue_number": 2258,
+        "issue_title": "RPC Standards # 36, October 05, 2026",
+        "start_time": "2026-10-05T15:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 1,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 26,
+        "discourse_topic_id": 29875,
+        "youtube_video_id": "IMRx4guFBJs"
+      },
+      {
+        "issue_number": 2277,
+        "issue_title": "RPC Standards # 37, October 19, 2026",
+        "start_time": "2026-10-19T15:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 1,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 27,
+        "discourse_topic_id": 30008,
+        "youtube_video_id": "euOJSP2DXYA"
+      },
+      {
+        "issue_number": 2301,
+        "issue_title": "RPC Standards # 38, November 16, 2026",
+        "start_time": "2026-11-16T15:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": false,
+        "upload_attempt_count": 1,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 28,
+        "discourse_topic_id": 30331,
+        "youtube_video_id": "y9Qdp-r1YAk"
       }
     ],
     "calendar_event_id": "bdlrq9mtdo9lmg981ut44k2of4"
@@ -6824,6 +7526,181 @@
         ],
         "occurrence_number": 50,
         "discourse_topic_id": 29618
+      },
+      {
+        "issue_number": 2229,
+        "issue_title": "EIP Editing Office Hour (EIP + ERC ) Meeting #114, September 29, 2026",
+        "start_time": "2026-09-29T16:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": true,
+        "skip_transcript_processing": true,
+        "youtube_upload_processed": false,
+        "transcript_processed": false,
+        "upload_attempt_count": 0,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": [
+          {
+            "broadcast_id": "zAWiFIhJFUM",
+            "stream_id": "6rYoXJ_3BbPyWx_GQDDRRQ1790021206917734",
+            "stream_url": "https://youtube.com/watch?v=zAWiFIhJFUM",
+            "rtmp_url": "rtmp://a.rtmp.youtube.com/live2/6yuj-487d-wc5a-4e7r-5fxx",
+            "scheduled_time": "2026-09-22T16:00:00.000Z"
+          }
+        ],
+        "occurrence_number": 51,
+        "discourse_topic_id": 29743
+      },
+      {
+        "issue_number": 2259,
+        "issue_title": "EIP Editing Office Hour (EIP + ERC ) Meeting #115, October 07, 2026",
+        "start_time": "2026-10-07T16:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": true,
+        "skip_transcript_processing": true,
+        "youtube_upload_processed": false,
+        "transcript_processed": false,
+        "upload_attempt_count": 0,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": [
+          {
+            "broadcast_id": "6N4LjzoJ0tQ",
+            "stream_id": "6rYoXJ_3BbPyWx_GQDDRRQ1791203945583351",
+            "stream_url": "https://youtube.com/watch?v=6N4LjzoJ0tQ",
+            "rtmp_url": "rtmp://a.rtmp.youtube.com/live2/zr19-crmg-354x-wzk8-3uc1",
+            "scheduled_time": "2026-10-07T16:00:00.000Z"
+          }
+        ],
+        "occurrence_number": 52,
+        "discourse_topic_id": 29876
+      },
+      {
+        "issue_number": 2270,
+        "issue_title": "EIP Editing Office Hour (EIP + ERC ) Meeting #116, October 14, 2026",
+        "start_time": "2026-10-14T16:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": true,
+        "skip_transcript_processing": true,
+        "youtube_upload_processed": false,
+        "transcript_processed": false,
+        "upload_attempt_count": 0,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": [
+          {
+            "broadcast_id": "a526wRGhKNw",
+            "stream_id": "6rYoXJ_3BbPyWx_GQDDRRQ1791817350782250",
+            "stream_url": "https://youtube.com/watch?v=a526wRGhKNw",
+            "rtmp_url": "rtmp://a.rtmp.youtube.com/live2/q0cs-vhwz-mc4s-19ds-4md6",
+            "scheduled_time": "2026-10-14T16:00:00.000Z"
+          }
+        ],
+        "occurrence_number": 53,
+        "discourse_topic_id": 29956
+      },
+      {
+        "issue_number": 2278,
+        "issue_title": "EIP Editing Office Hour (EIP + ERC ) Meeting #117, October 20, 2026",
+        "start_time": "2026-10-20T16:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": true,
+        "skip_transcript_processing": true,
+        "youtube_upload_processed": false,
+        "transcript_processed": false,
+        "upload_attempt_count": 0,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": [
+          {
+            "broadcast_id": "fueXKCldKFY",
+            "stream_id": "6rYoXJ_3BbPyWx_GQDDRRQ1792443218301099",
+            "stream_url": "https://youtube.com/watch?v=fueXKCldKFY",
+            "rtmp_url": "rtmp://a.rtmp.youtube.com/live2/48aa-s1b1-jqqh-et61-4j7r",
+            "scheduled_time": "2026-10-20T16:00:00.000Z"
+          }
+        ],
+        "occurrence_number": 54,
+        "discourse_topic_id": 30011
+      },
+      {
+        "issue_number": 2287,
+        "issue_title": "EIP Editing Office Hour (EIP + ERC ) Meeting #118, October 27, 2026",
+        "start_time": "2026-10-27T15:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": true,
+        "skip_transcript_processing": true,
+        "youtube_upload_processed": false,
+        "transcript_processed": false,
+        "upload_attempt_count": 0,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": [
+          {
+            "broadcast_id": "ra3wXbEap1I",
+            "stream_id": "6rYoXJ_3BbPyWx_GQDDRRQ1793024622028985",
+            "stream_url": "https://youtube.com/watch?v=ra3wXbEap1I",
+            "rtmp_url": "rtmp://a.rtmp.youtube.com/live2/63hx-f82y-xuxg-t1ae-6u08",
+            "scheduled_time": "2026-10-27T15:00:00.000Z"
+          }
+        ],
+        "occurrence_number": 55,
+        "discourse_topic_id": 30083
+      },
+      {
+        "issue_number": 2297,
+        "issue_title": "EIP Editing Office Hour (EIP + ERC ) Meeting #119, November 10, 2026",
+        "start_time": "2026-11-10T16:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": true,
+        "skip_transcript_processing": true,
+        "youtube_upload_processed": false,
+        "transcript_processed": false,
+        "upload_attempt_count": 0,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": [
+          {
+            "broadcast_id": "mVVbQkfq5p8",
+            "stream_id": "6rYoXJ_3BbPyWx_GQDDRRQ1794236206932248",
+            "stream_url": "https://youtube.com/watch?v=mVVbQkfq5p8",
+            "rtmp_url": "rtmp://a.rtmp.youtube.com/live2/bf8e-7dwr-vaca-chdv-7s35",
+            "scheduled_time": "2026-11-10T16:00:00.000Z"
+          }
+        ],
+        "occurrence_number": 56,
+        "discourse_topic_id": 30319
+      },
+      {
+        "issue_number": 2307,
+        "issue_title": "EIP Editing Office Hour (EIP + ERC ) Meeting #120, November 24, 2026",
+        "start_time": "2026-11-24T16:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": true,
+        "skip_transcript_processing": true,
+        "youtube_upload_processed": false,
+        "transcript_processed": false,
+        "upload_attempt_count": 0,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": [
+          {
+            "broadcast_id": "JppKHbUdwBw",
+            "stream_id": "6rYoXJ_3BbPyWx_GQDDRRQ1794948333693333",
+            "stream_url": "https://youtube.com/watch?v=JppKHbUdwBw",
+            "rtmp_url": "rtmp://a.rtmp.youtube.com/live2/bet7-3xaj-28u1-geru-ayqe",
+            "scheduled_time": "2026-11-24T16:00:00.000Z"
+          }
+        ],
+        "occurrence_number": 57,
+        "discourse_topic_id": 30419
       }
     ],
     "calendar_event_id": "clalahl1qmmi93fkv6e3ffllk4"
@@ -8621,6 +9498,78 @@
         "occurrence_number": 15,
         "discourse_topic_id": 29668,
         "youtube_video_id": "6luxEj07IiI"
+      },
+      {
+        "issue_number": 2236,
+        "issue_title": "Post Quantum transaction signature (PQTS) Breakout #16",
+        "start_time": "2026-09-30T13:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 1,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 16,
+        "discourse_topic_id": 29791,
+        "youtube_video_id": "hXG-ahMY2oA"
+      },
+      {
+        "issue_number": 2283,
+        "issue_title": "Post Quantum transaction signature (PQTS) Breakout #17",
+        "start_time": "2026-10-28T14:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 1,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 17,
+        "discourse_topic_id": 30058,
+        "youtube_video_id": "oFDXXviYdXA"
+      },
+      {
+        "issue_number": 2298,
+        "issue_title": "Post Quantum transaction signature (PQTS) Breakout #18",
+        "start_time": "2026-11-11T14:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 1,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 18,
+        "discourse_topic_id": 30321,
+        "youtube_video_id": "1i4dxcHTRA8"
+      },
+      {
+        "issue_number": 2312,
+        "issue_title": "Post Quantum transaction signature (PQTS) Breakout #19",
+        "start_time": "2026-11-25T15:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 1,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 19,
+        "discourse_topic_id": 30431,
+        "youtube_video_id": "76rg5YvnPJQ"
       }
     ],
     "duration": 60,
@@ -8774,6 +9723,24 @@
         "occurrence_number": 8,
         "discourse_topic_id": 29617,
         "youtube_video_id": "sd2EPjsK1XY"
+      },
+      {
+        "issue_number": 2269,
+        "issue_title": "L1-zkEVM breakout #09, October 14, 2026",
+        "start_time": "2026-10-14T15:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 4,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 9,
+        "discourse_topic_id": 29953,
+        "youtube_video_id": "VJnUl6udMGg"
       }
     ],
     "duration": 60,
@@ -9133,10 +10100,46 @@
         "occurrence_number": 11,
         "discourse_topic_id": 29647,
         "youtube_video_id": "u2eIAnIsvAQ"
+      },
+      {
+        "issue_number": 2240,
+        "issue_title": "Encrypt The Mempool #11, October 14th, 2026",
+        "start_time": "2026-10-14T15:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 1,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 12,
+        "discourse_topic_id": 29793,
+        "youtube_video_id": "daie2AmdpOs"
+      },
+      {
+        "issue_number": 2300,
+        "issue_title": "Encrypt The Mempool #12, November 11, 2026",
+        "start_time": "2026-11-11T15:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 1,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 13,
+        "discourse_topic_id": 30334,
+        "youtube_video_id": "5rWjW85uUH8"
       }
     ],
     "duration": 30,
-    "calendar_event_id": "i6bpc0to667gmipkhrltlrap4o"
+    "calendar_event_id": "8ep6ohk1vfpr2rbh6259js60js"
   },
   "fcr": {
     "call_series": "fcr",
@@ -9477,15 +10480,70 @@
         "duration": 60,
         "skip_youtube_upload": false,
         "skip_transcript_processing": false,
-        "youtube_upload_processed": false,
-        "transcript_processed": false,
-        "upload_attempt_count": 0,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 1,
         "transcript_attempt_count": 0,
         "telegram_message_id": null,
         "youtube_streams_posted_to_discourse": false,
         "youtube_streams": null,
         "occurrence_number": 5,
-        "discourse_topic_id": 29672
+        "discourse_topic_id": 29672,
+        "youtube_video_id": "Uhrx_xh_Hhg"
+      },
+      {
+        "issue_number": 2241,
+        "issue_title": "Frame Transaction Breakout #6, Oct 6, 2026",
+        "start_time": "2026-10-06T14:30:00Z",
+        "duration": 60,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 2,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 6,
+        "discourse_topic_id": 29801,
+        "youtube_video_id": "r7w0rd_TCxo"
+      },
+      {
+        "issue_number": 2272,
+        "issue_title": "Frame Transaction Breakout #7, Oct 20, 2026",
+        "start_time": "2026-10-20T14:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 1,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 7,
+        "discourse_topic_id": 29961,
+        "youtube_video_id": "C0rD8pi3B3I"
+      },
+      {
+        "issue_number": 2295,
+        "issue_title": "Frame Transaction Breakout #8, Nov 17, 2026",
+        "start_time": "2026-11-17T14:00:00Z",
+        "duration": 60,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 1,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 8,
+        "discourse_topic_id": 30274,
+        "youtube_video_id": "K7LSqIMjo2w"
       }
     ],
     "duration": 60,
@@ -9639,6 +10697,60 @@
         "occurrence_number": 8,
         "discourse_topic_id": 29630,
         "youtube_video_id": "MChUBq0ZT94"
+      },
+      {
+        "issue_number": 2262,
+        "issue_title": "P2P networking #9 October 07, 2026",
+        "start_time": "2026-10-07T15:30:00Z",
+        "duration": 60,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 4,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 9,
+        "discourse_topic_id": 29902,
+        "youtube_video_id": "Av6VvmP6V_k"
+      },
+      {
+        "issue_number": 2274,
+        "issue_title": "P2P networking #10 October 21, 2026",
+        "start_time": "2026-10-21T15:30:00Z",
+        "duration": 60,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 2,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 10,
+        "discourse_topic_id": 29970,
+        "youtube_video_id": "iNig7M-Ay8U"
+      },
+      {
+        "issue_number": 2302,
+        "issue_title": "P2P networking #11 November 18, 2026",
+        "start_time": "2026-11-18T15:30:00Z",
+        "duration": 60,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 3,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 11,
+        "discourse_topic_id": 30433,
+        "youtube_video_id": "0igAIWi840o"
       }
     ],
     "duration": 60,
@@ -9751,5 +10863,121 @@
     ],
     "duration": 60,
     "calendar_event_id": "rmeqvsu73ue57eog9kreh9duv4"
+  },
+  "pqcl": {
+    "call_series": "pqcl",
+    "meeting_id": "89354417194",
+    "occurrence_rate": "weekly",
+    "occurrences": [
+      {
+        "issue_number": 2304,
+        "issue_title": "PQ-CL Breakout #1, November 17, 2026",
+        "start_time": "2026-11-17T14:00:00Z",
+        "duration": 120,
+        "skip_youtube_upload": true,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": false,
+        "upload_attempt_count": 3,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 1,
+        "discourse_topic_id": 30379,
+        "youtube_video_id": "PLuof56RWao"
+      },
+      {
+        "issue_number": 2310,
+        "issue_title": "PQ-CL Breakout #2, November 18, 2026",
+        "start_time": "2026-11-18T14:00:00Z",
+        "duration": 120,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 1,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 2,
+        "discourse_topic_id": 30422,
+        "youtube_video_id": "GNX7IbGlR4o"
+      },
+      {
+        "issue_number": 2313,
+        "issue_title": "PQ-CL Breakout #3, November 20, 2026",
+        "start_time": "2026-11-20T14:00:00Z",
+        "duration": 120,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 1,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 3,
+        "discourse_topic_id": 30437,
+        "youtube_video_id": "xc35U80QOVM"
+      },
+      {
+        "issue_number": 2315,
+        "issue_title": "PQ-CL Breakout #4, November 24, 2026",
+        "start_time": "2026-11-24T14:00:00Z",
+        "duration": 120,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 1,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 4,
+        "discourse_topic_id": 30460,
+        "youtube_video_id": "th198L2P66M"
+      },
+      {
+        "issue_number": 2319,
+        "issue_title": "PQ-CL Breakout #5, November 27, 2026",
+        "start_time": "2026-11-27T14:00:00Z",
+        "duration": 120,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": true,
+        "transcript_processed": true,
+        "upload_attempt_count": 2,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 5,
+        "discourse_topic_id": 30499,
+        "youtube_video_id": "rVujfU2x3zM"
+      },
+      {
+        "issue_number": 2321,
+        "issue_title": "PQ-CL Breakout #6, December 1, 2026",
+        "start_time": "2026-12-01T14:00:00Z",
+        "duration": 120,
+        "skip_youtube_upload": false,
+        "skip_transcript_processing": false,
+        "youtube_upload_processed": false,
+        "transcript_processed": false,
+        "upload_attempt_count": 0,
+        "transcript_attempt_count": 0,
+        "telegram_message_id": null,
+        "youtube_streams_posted_to_discourse": false,
+        "youtube_streams": null,
+        "occurrence_number": 6,
+        "discourse_topic_id": 30529
+      }
+    ],
+    "duration": 120,
+    "calendar_event_id": "csoqh6i2ie9m440tjl7a40itfs"
   }
 }
